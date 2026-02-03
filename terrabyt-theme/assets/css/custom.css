@@ -1,0 +1,851 @@
+/**
+ * Custom CSS - Additional theme styles
+ *
+ * @package Terrabyt
+ */
+
+/* ========================================
+   Animations
+   ======================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* ========================================
+   Loading States
+   ======================================== */
+
+.tb-loading {
+    position: relative;
+    pointer-events: none;
+}
+
+.tb-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 24px;
+    height: 24px;
+    margin: -12px 0 0 -12px;
+    border: 2px solid var(--tb-border-color);
+    border-top-color: var(--tb-primary);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+.tb-loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.tb-spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid var(--tb-border-color);
+    border-top-color: var(--tb-primary);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+/* ========================================
+   Skeleton Loaders
+   ======================================== */
+
+.tb-skeleton {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s infinite;
+    border-radius: 4px;
+}
+
+@keyframes skeleton-loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+.tb-skeleton-text {
+    height: 16px;
+    margin-bottom: 8px;
+}
+
+.tb-skeleton-title {
+    height: 24px;
+    width: 60%;
+    margin-bottom: 16px;
+}
+
+.tb-skeleton-image {
+    width: 100%;
+    padding-top: 100%;
+}
+
+/* ========================================
+   Tooltips
+   ======================================== */
+
+[data-tooltip] {
+    position: relative;
+}
+
+[data-tooltip]::before {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 6px 12px;
+    background: var(--tb-dark);
+    color: #fff;
+    font-size: 12px;
+    white-space: nowrap;
+    border-radius: 4px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.2s ease;
+    z-index: 10;
+}
+
+[data-tooltip]::after {
+    content: '';
+    position: absolute;
+    bottom: calc(100% - 5px);
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: var(--tb-dark);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.2s ease;
+}
+
+[data-tooltip]:hover::before,
+[data-tooltip]:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ========================================
+   Badges
+   ======================================== */
+
+.tb-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+}
+
+.tb-badge-primary {
+    background: var(--tb-primary);
+    color: #fff;
+}
+
+.tb-badge-secondary {
+    background: var(--tb-secondary);
+    color: #fff;
+}
+
+.tb-badge-success {
+    background: var(--tb-success);
+    color: #fff;
+}
+
+.tb-badge-danger {
+    background: var(--tb-danger);
+    color: #fff;
+}
+
+.tb-badge-warning {
+    background: var(--tb-warning);
+    color: #fff;
+}
+
+.tb-badge-info {
+    background: var(--tb-info);
+    color: #fff;
+}
+
+/* ========================================
+   Alerts / Notices
+   ======================================== */
+
+.tb-alert {
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.tb-alert i {
+    font-size: 18px;
+    margin-top: 2px;
+}
+
+.tb-alert-success {
+    background: rgba(40, 167, 69, 0.1);
+    border: 1px solid var(--tb-success);
+    color: var(--tb-success);
+}
+
+.tb-alert-danger {
+    background: rgba(220, 53, 69, 0.1);
+    border: 1px solid var(--tb-danger);
+    color: var(--tb-danger);
+}
+
+.tb-alert-warning {
+    background: rgba(255, 193, 7, 0.1);
+    border: 1px solid var(--tb-warning);
+    color: #856404;
+}
+
+.tb-alert-info {
+    background: rgba(23, 162, 184, 0.1);
+    border: 1px solid var(--tb-info);
+    color: var(--tb-info);
+}
+
+/* ========================================
+   Cards
+   ======================================== */
+
+.tb-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.tb-card-header {
+    padding: 20px;
+    border-bottom: 1px solid var(--tb-border-color);
+}
+
+.tb-card-body {
+    padding: 20px;
+}
+
+.tb-card-footer {
+    padding: 20px;
+    border-top: 1px solid var(--tb-border-color);
+    background: var(--tb-light);
+}
+
+/* ========================================
+   Tabs
+   ======================================== */
+
+.tb-tabs-nav {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid var(--tb-border-color);
+    margin-bottom: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tb-tabs-nav li {
+    margin: 0;
+}
+
+.tb-tabs-nav li a {
+    display: block;
+    padding: 15px 25px;
+    color: var(--tb-text);
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.3s ease;
+}
+
+.tb-tabs-nav li a:hover {
+    color: var(--tb-primary);
+}
+
+.tb-tabs-nav li.active a,
+.tb-tabs-nav li a:focus {
+    color: var(--tb-primary);
+    border-bottom-color: var(--tb-primary);
+}
+
+.tb-tab-panel {
+    padding: 25px 0;
+    display: none;
+}
+
+.tb-tab-panel.active {
+    display: block;
+}
+
+/* ========================================
+   Accordions
+   ======================================== */
+
+.tb-accordion {
+    border: 1px solid var(--tb-border-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tb-accordion-item {
+    border-bottom: 1px solid var(--tb-border-color);
+}
+
+.tb-accordion-item:last-child {
+    border-bottom: none;
+}
+
+.tb-accordion-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    cursor: pointer;
+    background: #fff;
+    transition: background 0.3s ease;
+}
+
+.tb-accordion-header:hover {
+    background: var(--tb-light);
+}
+
+.tb-accordion-header h4 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.tb-accordion-header i {
+    transition: transform 0.3s ease;
+}
+
+.tb-accordion-item.active .tb-accordion-header i {
+    transform: rotate(180deg);
+}
+
+.tb-accordion-content {
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.tb-accordion-item.active .tb-accordion-content {
+    padding: 20px;
+    max-height: 1000px;
+}
+
+/* ========================================
+   Progress Bars
+   ======================================== */
+
+.tb-progress {
+    height: 10px;
+    background: var(--tb-light);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.tb-progress-bar {
+    height: 100%;
+    background: var(--tb-primary);
+    border-radius: 5px;
+    transition: width 0.6s ease;
+}
+
+.tb-progress-bar.animated {
+    background: linear-gradient(
+        45deg,
+        var(--tb-primary) 25%,
+        rgba(255, 255, 255, 0.2) 25%,
+        rgba(255, 255, 255, 0.2) 50%,
+        var(--tb-primary) 50%,
+        var(--tb-primary) 75%,
+        rgba(255, 255, 255, 0.2) 75%
+    );
+    background-size: 30px 30px;
+    animation: progress-animation 1s linear infinite;
+}
+
+@keyframes progress-animation {
+    0% {
+        background-position: 0 0;
+    }
+    100% {
+        background-position: 30px 0;
+    }
+}
+
+/* ========================================
+   Rating Stars
+   ======================================== */
+
+.tb-star-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.tb-star-rating i {
+    font-size: 14px;
+    color: #ddd;
+}
+
+.tb-star-rating i.filled {
+    color: var(--tb-secondary);
+}
+
+.tb-star-rating .count {
+    margin-left: 8px;
+    font-size: 13px;
+    color: var(--tb-text-light);
+}
+
+/* ========================================
+   Quantity Input
+   ======================================== */
+
+.tb-quantity {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--tb-border-color);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.tb-quantity button {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--tb-light);
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.tb-quantity button:hover {
+    background: var(--tb-border-color);
+}
+
+.tb-quantity input {
+    width: 50px;
+    height: 36px;
+    text-align: center;
+    border: none;
+    border-left: 1px solid var(--tb-border-color);
+    border-right: 1px solid var(--tb-border-color);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.tb-quantity input:focus {
+    outline: none;
+}
+
+/* ========================================
+   Price Display
+   ======================================== */
+
+.tb-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.tb-price .price-main {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--tb-primary);
+}
+
+.tb-price .price-original {
+    font-size: 16px;
+    color: var(--tb-text-light);
+    text-decoration: line-through;
+}
+
+.tb-price .price-usd {
+    font-size: 14px;
+    color: var(--tb-text-light);
+}
+
+.tb-price .price-tax {
+    font-size: 12px;
+    color: var(--tb-text-light);
+}
+
+/* ========================================
+   Stock Status
+   ======================================== */
+
+.tb-stock-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.tb-stock-status.in-stock {
+    color: var(--tb-success);
+}
+
+.tb-stock-status.out-of-stock {
+    color: var(--tb-danger);
+}
+
+.tb-stock-status.low-stock {
+    color: var(--tb-warning);
+}
+
+/* ========================================
+   Social Buttons
+   ======================================== */
+
+.tb-social-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.tb-social-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.tb-social-btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+.tb-social-btn.facebook {
+    background: #1877f2;
+}
+
+.tb-social-btn.twitter {
+    background: #1da1f2;
+}
+
+.tb-social-btn.instagram {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.tb-social-btn.linkedin {
+    background: #0a66c2;
+}
+
+.tb-social-btn.youtube {
+    background: #ff0000;
+}
+
+.tb-social-btn.whatsapp {
+    background: #25d366;
+}
+
+/* ========================================
+   Breadcrumbs
+   ======================================== */
+
+.tb-breadcrumbs {
+    background: var(--tb-light);
+    padding: 15px 0;
+}
+
+.tb-breadcrumbs-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tb-breadcrumbs-list li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.tb-breadcrumbs-list li:not(:last-child)::after {
+    content: '/';
+    color: var(--tb-text-light);
+}
+
+.tb-breadcrumbs-list li a {
+    color: var(--tb-text-light);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.tb-breadcrumbs-list li a:hover {
+    color: var(--tb-primary);
+}
+
+.tb-breadcrumbs-list li.current {
+    color: var(--tb-primary);
+    font-weight: 500;
+}
+
+/* ========================================
+   Back to Top
+   ======================================== */
+
+.tb-back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--tb-primary);
+    color: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    z-index: 999;
+    border: none;
+    box-shadow: 0 4px 15px rgba(26, 58, 110, 0.3);
+}
+
+.tb-back-to-top:hover {
+    background: var(--tb-secondary);
+    transform: translateY(-5px);
+}
+
+.tb-back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* ========================================
+   WhatsApp Button
+   ======================================== */
+
+.tb-whatsapp-float {
+    position: fixed;
+    bottom: 90px;
+    right: 30px;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 28px;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.tb-whatsapp-float:hover {
+    transform: scale(1.1);
+    color: #fff;
+}
+
+/* ========================================
+   Empty States
+   ======================================== */
+
+.tb-empty-state {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.tb-empty-state .empty-icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--tb-light);
+    border-radius: 50%;
+}
+
+.tb-empty-state .empty-icon i {
+    font-size: 40px;
+    color: var(--tb-text-light);
+}
+
+.tb-empty-state h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.tb-empty-state p {
+    color: var(--tb-text-light);
+    margin-bottom: 25px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ========================================
+   Custom Scrollbar
+   ======================================== */
+
+.tb-custom-scroll::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.tb-custom-scroll::-webkit-scrollbar-track {
+    background: var(--tb-light);
+    border-radius: 3px;
+}
+
+.tb-custom-scroll::-webkit-scrollbar-thumb {
+    background: var(--tb-border-color);
+    border-radius: 3px;
+}
+
+.tb-custom-scroll::-webkit-scrollbar-thumb:hover {
+    background: var(--tb-text-light);
+}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+    .tb-header,
+    .tb-footer,
+    .tb-sidebar,
+    .tb-back-to-top,
+    .tb-whatsapp-float,
+    .tb-product-actions,
+    .tb-social-share {
+        display: none !important;
+    }
+
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+    }
+
+    .tb-container {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    a {
+        text-decoration: underline;
+    }
+
+    img {
+        max-width: 100% !important;
+    }
+}
