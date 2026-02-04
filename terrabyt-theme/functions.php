@@ -341,6 +341,9 @@ if ( class_exists( 'WooCommerce' ) ) {
 // Walker classes
 require TERRABYT_DIR . '/inc/walkers/class-nav-walker.php';
 
+// Demo Importer
+require TERRABYT_DIR . '/inc/class-demo-importer.php';
+
 /**
  * AJAX Search functionality
  */

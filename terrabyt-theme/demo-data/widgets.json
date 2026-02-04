@@ -1,0 +1,107 @@
+{
+  "sidebar-shop": [
+    {
+      "widget": "woocommerce_product_categories",
+      "settings": {
+        "title": "Product Categories",
+        "orderby": "name",
+        "dropdown": 0,
+        "count": 1,
+        "hierarchical": 1,
+        "show_children_only": 0,
+        "hide_empty": 1,
+        "max_depth": 2
+      }
+    },
+    {
+      "widget": "woocommerce_price_filter",
+      "settings": {
+        "title": "Filter by Price"
+      }
+    },
+    {
+      "widget": "woocommerce_rating_filter",
+      "settings": {
+        "title": "Filter by Rating"
+      }
+    },
+    {
+      "widget": "woocommerce_layered_nav",
+      "settings": {
+        "title": "Filter by Brand",
+        "attribute": "product_brand",
+        "display_type": "list",
+        "query_type": "and"
+      }
+    }
+  ],
+  "footer-1": [
+    {
+      "widget": "text",
+      "settings": {
+        "title": "About Us",
+        "text": "<p>Your trusted IT wholesale and retail distribution partner. We provide cutting-edge technology solutions at competitive prices.</p><p><strong>Business Hours:</strong><br>Sat-Thu: 9:00 AM - 6:00 PM<br>Friday: Closed</p>",
+        "filter": true
+      }
+    }
+  ],
+  "footer-2": [
+    {
+      "widget": "nav_menu",
+      "settings": {
+        "title": "Quick Links",
+        "nav_menu": "footer-menu"
+      }
+    }
+  ],
+  "footer-3": [
+    {
+      "widget": "woocommerce_product_categories",
+      "settings": {
+        "title": "Categories",
+        "orderby": "name",
+        "dropdown": 0,
+        "count": 0,
+        "hierarchical": 0,
+        "show_children_only": 0,
+        "hide_empty": 1,
+        "max_depth": 1
+      }
+    }
+  ],
+  "footer-4": [
+    {
+      "widget": "text",
+      "settings": {
+        "title": "Contact Info",
+        "text": "<p><i class=\"fas fa-map-marker-alt\"></i> Tech Business Center<br>Innovation District, Dubai, UAE</p><p><i class=\"fas fa-phone\"></i> +971 4 238 0921</p><p><i class=\"fas fa-envelope\"></i> sales@example.com</p><p><i class=\"fab fa-whatsapp\"></i> +971 4 238 0921</p>",
+        "filter": true
+      }
+    }
+  ],
+  "sidebar-1": [
+    {
+      "widget": "search",
+      "settings": {
+        "title": "Search"
+      }
+    },
+    {
+      "widget": "recent-posts",
+      "settings": {
+        "title": "Recent Posts",
+        "number": 5,
+        "show_date": true
+      }
+    },
+    {
+      "widget": "categories",
+      "settings": {
+        "title": "Categories",
+        "count": true,
+        "hierarchical": true,
+        "dropdown": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1128 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+    xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+    <title>Terrabyt Demo Products</title>
+    <link>http://localhost</link>
+    <description>Demo products for Terrabyt Theme</description>
+    <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+    <language>en-US</language>
+    <wp:wxr_version>1.2</wp:wxr_version>
+
+    <!-- Product 1: WiFi 6 Router -->
+    <item>
+        <title>TechWave AX6000 WiFi 6 Router</title>
+        <link>http://localhost/product/techwave-ax6000-wifi-6-router/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=101</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The TechWave AX6000 is a high-performance WiFi 6 router designed for demanding home and small office environments. With support for the latest 802.11ax standard, this router delivers blazing-fast wireless speeds up to 6000 Mbps.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>WiFi 6 (802.11ax) technology with speeds up to 6000 Mbps</li>
+<li>8 high-gain antennas for extended coverage</li>
+<li>MU-MIMO and OFDMA for multiple device support</li>
+<li>4x Gigabit LAN ports + 1x 2.5G WAN port</li>
+<li>USB 3.0 port for file sharing</li>
+<li>Advanced QoS for gaming and streaming</li>
+<li>Easy setup with mobile app</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>Wireless Standard: 802.11ax/ac/n/a 5GHz, 802.11ax/n/b/g 2.4GHz</li>
+<li>Frequency: 2.4GHz and 5GHz dual-band</li>
+<li>Data Rate: Up to 4804 Mbps (5GHz) + 1148 Mbps (2.4GHz)</li>
+<li>Processor: 1.8GHz Quad-Core CPU</li>
+<li>Memory: 512MB RAM, 256MB Flash</li>
+<li>Coverage: Up to 3000 sq ft</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[High-performance WiFi 6 router with speeds up to 6000 Mbps, perfect for gaming and 4K streaming.]]></excerpt:encoded>
+        <wp:post_id>101</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>techwave-ax6000-wifi-6-router</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="routers"><![CDATA[Routers]]></category>
+        <category domain="product_brand" nicename="techwave"><![CDATA[TechWave]]></category>
+        <category domain="product_tag" nicename="wifi6"><![CDATA[WiFi 6]]></category>
+        <category domain="product_tag" nicename="gigabit"><![CDATA[Gigabit]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>TW-AX6000</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>899</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sale_price</wp:meta_key>
+            <wp:meta_value>749</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>749</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>45</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_featured</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_weight</wp:meta_key>
+            <wp:meta_value>1.2</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>156</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>4.5</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>28</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+    <!-- Product 2: 5G Router -->
+    <item>
+        <title>NetPro 5G Enterprise Router</title>
+        <link>http://localhost/product/netpro-5g-enterprise-router/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=102</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The NetPro 5G Enterprise Router brings ultra-fast 5G connectivity to your business. With support for both 5G and 4G LTE networks, this router ensures reliable internet access for mission-critical applications.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>5G NR Sub-6GHz support with speeds up to 3.4 Gbps</li>
+<li>4G LTE Cat 20 fallback</li>
+<li>Dual SIM with automatic failover</li>
+<li>WiFi 6 for wireless distribution</li>
+<li>4x Gigabit LAN ports</li>
+<li>VPN support (IPSec, OpenVPN, WireGuard)</li>
+<li>Enterprise-grade security features</li>
+<li>Cloud management platform</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>5G Bands: n1, n3, n28, n41, n77, n78, n79</li>
+<li>LTE Bands: B1-B5, B7, B8, B12, B13, B20, B25, B26, B28, B66</li>
+<li>Processor: Qualcomm SDX55 5G Modem</li>
+<li>Memory: 1GB RAM, 4GB Flash</li>
+<li>Operating Temperature: -20°C to 60°C</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[Enterprise-grade 5G router with dual SIM failover and WiFi 6 distribution.]]></excerpt:encoded>
+        <wp:post_id>102</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>netpro-5g-enterprise-router</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="routers"><![CDATA[Routers]]></category>
+        <category domain="product_brand" nicename="netpro"><![CDATA[NetPro]]></category>
+        <category domain="product_tag" nicename="5g"><![CDATA[5G]]></category>
+        <category domain="product_tag" nicename="enterprise"><![CDATA[Enterprise]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>NP-5G-ENT</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>1499</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>1499</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>23</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_featured</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>89</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>4.8</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>15</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+    <!-- Product 3: 24-Port PoE Switch -->
+    <item>
+        <title>CloudLink 24-Port Gigabit PoE+ Switch</title>
+        <link>http://localhost/product/cloudlink-24-port-gigabit-poe-switch/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=103</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The CloudLink 24-Port Gigabit PoE+ Switch is designed for small to medium businesses requiring reliable Power over Ethernet capabilities. With a total PoE budget of 370W, it can power IP cameras, VoIP phones, and wireless access points.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>24x Gigabit PoE+ ports (IEEE 802.3af/at)</li>
+<li>4x 10G SFP+ uplink ports</li>
+<li>370W total PoE budget</li>
+<li>Layer 2+ managed switch</li>
+<li>VLAN, QoS, and ACL support</li>
+<li>Web-based and CLI management</li>
+<li>Fanless design for quiet operation</li>
+<li>Rack-mountable (1U)</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>Switching Capacity: 128 Gbps</li>
+<li>Forwarding Rate: 95.2 Mpps</li>
+<li>MAC Address Table: 16K</li>
+<li>Jumbo Frame: 9KB</li>
+<li>Power Consumption: Max 450W</li>
+<li>Dimensions: 440 x 220 x 44mm</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[24-port Gigabit PoE+ managed switch with 370W budget and 10G SFP+ uplinks.]]></excerpt:encoded>
+        <wp:post_id>103</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>cloudlink-24-port-gigabit-poe-switch</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="switches"><![CDATA[Switches]]></category>
+        <category domain="product_brand" nicename="cloudlink"><![CDATA[CloudLink]]></category>
+        <category domain="product_tag" nicename="poe"><![CDATA[PoE]]></category>
+        <category domain="product_tag" nicename="gigabit"><![CDATA[Gigabit]]></category>
+        <category domain="product_tag" nicename="enterprise"><![CDATA[Enterprise]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>CL-SW24P-370</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>649</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sale_price</wp:meta_key>
+            <wp:meta_value>549</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>549</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>67</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_featured</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>234</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>4.7</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>42</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+    <!-- Product 4: WiFi 6 Access Point -->
+    <item>
+        <title>EliteNet WiFi 6 Ceiling Access Point</title>
+        <link>http://localhost/product/elitenet-wifi-6-ceiling-access-point/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=104</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The EliteNet WiFi 6 Ceiling Access Point delivers enterprise-grade wireless performance with easy ceiling or wall mounting. Ideal for offices, hotels, and retail environments requiring high-density WiFi coverage.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>WiFi 6 (802.11ax) with speeds up to 3000 Mbps</li>
+<li>2x2 MU-MIMO on both bands</li>
+<li>OFDMA for improved multi-device performance</li>
+<li>PoE powered (802.3at)</li>
+<li>Seamless roaming with 802.11k/v/r</li>
+<li>Cloud or controller management</li>
+<li>Supports up to 500 concurrent clients</li>
+<li>IP65 rated housing</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>Wireless Standard: 802.11ax/ac/n/a 5GHz, 802.11ax/n/b/g 2.4GHz</li>
+<li>Data Rate: 2402 Mbps (5GHz) + 574 Mbps (2.4GHz)</li>
+<li>Antenna Gain: 4dBi internal antennas</li>
+<li>Coverage: Up to 1500 sq ft</li>
+<li>Power: 802.3at PoE (15W typical)</li>
+<li>Dimensions: 220 x 220 x 45mm</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[Enterprise WiFi 6 access point with ceiling mount design and PoE power.]]></excerpt:encoded>
+        <wp:post_id>104</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>elitenet-wifi-6-ceiling-access-point</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="access-points"><![CDATA[Access Points]]></category>
+        <category domain="product_brand" nicename="elitenet"><![CDATA[EliteNet]]></category>
+        <category domain="product_tag" nicename="wifi6"><![CDATA[WiFi 6]]></category>
+        <category domain="product_tag" nicename="poe"><![CDATA[PoE]]></category>
+        <category domain="product_tag" nicename="enterprise"><![CDATA[Enterprise]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>EN-AP6-3000</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>299</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>299</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>120</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_featured</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>312</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>4.6</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>56</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+    <!-- Product 5: IP Phone -->
+    <item>
+        <title>VoiceMax Pro IP Phone</title>
+        <link>http://localhost/product/voicemax-pro-ip-phone/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=105</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The VoiceMax Pro is a feature-rich IP phone designed for business professionals. With HD voice quality, a color display, and Bluetooth support, it enhances productivity and communication.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>4.3" color LCD display</li>
+<li>HD voice with Opus codec support</li>
+<li>6 SIP accounts</li>
+<li>Built-in Bluetooth 5.0</li>
+<li>Dual Gigabit Ethernet ports</li>
+<li>PoE powered (802.3af)</li>
+<li>USB port for headset/recording</li>
+<li>27 programmable keys</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>Protocols: SIP, SRTP, TLS</li>
+<li>Audio Codecs: G.722, G.711, G.729, Opus</li>
+<li>Display: 480 x 272 pixels color LCD</li>
+<li>Network: 2x Gigabit Ethernet (PC passthrough)</li>
+<li>Power: PoE 802.3af or 5V DC adapter</li>
+<li>Dimensions: 210 x 205 x 160mm</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[Professional IP phone with color display, Bluetooth, and HD voice quality.]]></excerpt:encoded>
+        <wp:post_id>105</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>voicemax-pro-ip-phone</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="ip-phones"><![CDATA[IP Phones]]></category>
+        <category domain="product_brand" nicename="voicemax"><![CDATA[VoiceMax]]></category>
+        <category domain="product_tag" nicename="poe"><![CDATA[PoE]]></category>
+        <category domain="product_tag" nicename="sme"><![CDATA[SME]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>VM-IP-PRO</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>189</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sale_price</wp:meta_key>
+            <wp:meta_value>159</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>159</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>89</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_featured</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>178</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>4.4</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>33</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+    <!-- Product 6: IP PBX -->
+    <item>
+        <title>VoiceMax UCM6308 IP PBX</title>
+        <link>http://localhost/product/voicemax-ucm6308-ip-pbx/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=106</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The VoiceMax UCM6308 is a powerful IP PBX appliance for medium to large businesses. Supporting up to 3000 users and 450 concurrent calls, it provides a complete unified communications solution.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>Supports up to 3000 users</li>
+<li>450 concurrent calls</li>
+<li>8 FXO + 8 FXS ports</li>
+<li>Built-in call recording</li>
+<li>Voicemail to email</li>
+<li>Auto attendant and IVR</li>
+<li>Conference bridge (32 parties)</li>
+<li>Video calling support</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>Processor: Quad-Core 1.5GHz ARM Cortex-A55</li>
+<li>Memory: 2GB DDR4 RAM</li>
+<li>Storage: 32GB eMMC + SD slot</li>
+<li>Network: 2x Gigabit Ethernet</li>
+<li>Analog Ports: 8 FXO, 8 FXS</li>
+<li>USB: 2x USB 2.0 ports</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[Enterprise IP PBX supporting up to 3000 users with FXO/FXS ports.]]></excerpt:encoded>
+        <wp:post_id>106</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>voicemax-ucm6308-ip-pbx</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="pbx-systems"><![CDATA[PBX Systems]]></category>
+        <category domain="product_brand" nicename="voicemax"><![CDATA[VoiceMax]]></category>
+        <category domain="product_tag" nicename="enterprise"><![CDATA[Enterprise]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>VM-UCM6308</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>1299</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>1299</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>15</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>45</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>4.9</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>12</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+    <!-- Product 7: IP Camera -->
+    <item>
+        <title>SecureView 4K PoE Dome Camera</title>
+        <link>http://localhost/product/secureview-4k-poe-dome-camera/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=107</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The SecureView 4K PoE Dome Camera delivers exceptional 8MP resolution with advanced AI features for intelligent surveillance. Perfect for retail, office, and commercial applications.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>8MP (4K) resolution sensor</li>
+<li>AI-powered analytics (face detection, line crossing)</li>
+<li>IR night vision up to 30m</li>
+<li>PoE powered (802.3af)</li>
+<li>IP67 weatherproof rating</li>
+<li>WDR 120dB for challenging lighting</li>
+<li>microSD card slot (up to 256GB)</li>
+<li>ONVIF Profile S/G/T compliant</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>Image Sensor: 1/2.8" Progressive Scan CMOS</li>
+<li>Resolution: 3840 x 2160 @ 20fps</li>
+<li>Lens: 2.8mm fixed (110° field of view)</li>
+<li>Compression: H.265+, H.264+, MJPEG</li>
+<li>Power: PoE 802.3af (max 12.5W)</li>
+<li>Operating Temperature: -30°C to 60°C</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[4K PoE dome camera with AI analytics and 30m night vision.]]></excerpt:encoded>
+        <wp:post_id>107</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>secureview-4k-poe-dome-camera</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="ip-cameras"><![CDATA[IP Cameras]]></category>
+        <category domain="product_brand" nicename="secureview"><![CDATA[SecureView]]></category>
+        <category domain="product_tag" nicename="poe"><![CDATA[PoE]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>SV-IPC-4K-D</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>249</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sale_price</wp:meta_key>
+            <wp:meta_value>199</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>199</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>156</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_featured</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>289</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>4.5</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>47</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+    <!-- Product 8: NVR -->
+    <item>
+        <title>SecureView 16-Channel 4K NVR</title>
+        <link>http://localhost/product/secureview-16-channel-4k-nvr/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=108</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The SecureView 16-Channel 4K NVR provides professional-grade video recording for IP surveillance systems. With support for 4K cameras and AI analytics, it's ideal for medium-sized installations.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>16 IP camera channels</li>
+<li>4K recording at 8MP per channel</li>
+<li>160 Mbps recording bandwidth</li>
+<li>Built-in 16-port PoE switch</li>
+<li>2 SATA ports (up to 20TB total)</li>
+<li>AI-powered smart search</li>
+<li>HDMI + VGA output (4K)</li>
+<li>Mobile app for remote viewing</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>Video Input: 16 channels, up to 8MP</li>
+<li>Recording Resolution: Up to 4K (3840x2160)</li>
+<li>Decoding: 4ch@4K or 8ch@4MP</li>
+<li>PoE Budget: 200W total</li>
+<li>Storage: 2x SATA HDD (max 10TB each)</li>
+<li>Network: 1x Gigabit Ethernet</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[16-channel 4K NVR with built-in PoE switch and AI analytics.]]></excerpt:encoded>
+        <wp:post_id>108</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>secureview-16-channel-4k-nvr</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="nvr-dvr"><![CDATA[NVR/DVR]]></category>
+        <category domain="product_brand" nicename="secureview"><![CDATA[SecureView]]></category>
+        <category domain="product_tag" nicename="poe"><![CDATA[PoE]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>SV-NVR-16P</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>699</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>699</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>34</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>67</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>4.6</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>18</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+    <!-- Product 9: 8-Port PoE Switch -->
+    <item>
+        <title>CloudLink 8-Port PoE Switch</title>
+        <link>http://localhost/product/cloudlink-8-port-poe-switch/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=109</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The CloudLink 8-Port PoE Switch is perfect for small office deployments. With 8 PoE ports and a compact design, it provides reliable power and connectivity for IP phones and cameras.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>8x Gigabit PoE ports (802.3af/at)</li>
+<li>2x Gigabit uplink ports</li>
+<li>120W total PoE budget</li>
+<li>Unmanaged plug-and-play</li>
+<li>Compact desktop design</li>
+<li>Fanless silent operation</li>
+<li>LED indicators for link/PoE status</li>
+<li>Metal housing for durability</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>Switching Capacity: 20 Gbps</li>
+<li>MAC Address Table: 4K</li>
+<li>PoE Standard: IEEE 802.3af/at</li>
+<li>Max Power per Port: 30W</li>
+<li>Power Consumption: Max 140W</li>
+<li>Dimensions: 200 x 100 x 30mm</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[Compact 8-port Gigabit PoE switch with 120W budget for small deployments.]]></excerpt:encoded>
+        <wp:post_id>109</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>cloudlink-8-port-poe-switch</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="switches"><![CDATA[Switches]]></category>
+        <category domain="product_brand" nicename="cloudlink"><![CDATA[CloudLink]]></category>
+        <category domain="product_tag" nicename="poe"><![CDATA[PoE]]></category>
+        <category domain="product_tag" nicename="gigabit"><![CDATA[Gigabit]]></category>
+        <category domain="product_tag" nicename="sme"><![CDATA[SME]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>CL-SW8P-120</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>129</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sale_price</wp:meta_key>
+            <wp:meta_value>99</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>99</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>234</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>456</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>4.3</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>89</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+    <!-- Product 10: WiFi 7 Router -->
+    <item>
+        <title>TechWave BE16000 WiFi 7 Router</title>
+        <link>http://localhost/product/techwave-be16000-wifi-7-router/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=110</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The TechWave BE16000 represents the cutting edge of wireless technology. As a WiFi 7 (802.11be) router, it delivers unprecedented speeds up to 16 Gbps with revolutionary 320MHz channels and Multi-Link Operation.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>WiFi 7 (802.11be) with speeds up to 16000 Mbps</li>
+<li>Tri-band: 2.4GHz + 5GHz + 6GHz</li>
+<li>320MHz channel bandwidth on 6GHz</li>
+<li>Multi-Link Operation (MLO)</li>
+<li>4096-QAM for higher throughput</li>
+<li>10G WAN port + 4x 2.5G LAN ports</li>
+<li>AI-powered network optimization</li>
+<li>Advanced parental controls</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>Wireless Standard: 802.11be/ax/ac/n/a/g/b</li>
+<li>Data Rate: 11520 Mbps (6GHz) + 4320 Mbps (5GHz) + 1032 Mbps (2.4GHz)</li>
+<li>Processor: 2.0GHz Quad-Core CPU</li>
+<li>Memory: 1GB RAM, 512MB Flash</li>
+<li>Coverage: Up to 4000 sq ft</li>
+<li>Max Clients: 200+ devices</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[Next-generation WiFi 7 router with tri-band support and 16 Gbps speeds.]]></excerpt:encoded>
+        <wp:post_id>110</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>techwave-be16000-wifi-7-router</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="routers"><![CDATA[Routers]]></category>
+        <category domain="product_brand" nicename="techwave"><![CDATA[TechWave]]></category>
+        <category domain="product_tag" nicename="wifi7"><![CDATA[WiFi 7]]></category>
+        <category domain="product_tag" nicename="home-office"><![CDATA[Home Office]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>TW-BE16000</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>1299</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>1299</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>18</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_featured</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>34</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>5.0</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>8</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+    <!-- Product 11: Entry-level IP Phone -->
+    <item>
+        <title>VoiceMax Basic IP Phone</title>
+        <link>http://localhost/product/voicemax-basic-ip-phone/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=111</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The VoiceMax Basic is an affordable entry-level IP phone perfect for call centers and high-volume deployments. With essential features and reliable performance, it offers excellent value.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>2.8" LCD display</li>
+<li>2 SIP accounts</li>
+<li>HD voice quality</li>
+<li>PoE powered (802.3af)</li>
+<li>Dual 10/100 Ethernet ports</li>
+<li>Headset port (RJ9)</li>
+<li>Wall-mountable</li>
+<li>Easy provisioning</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>Protocols: SIP RFC 3261</li>
+<li>Audio Codecs: G.722, G.711, G.729</li>
+<li>Display: 132 x 64 pixels LCD</li>
+<li>Network: 2x 10/100 Ethernet</li>
+<li>Power: PoE 802.3af or 5V DC</li>
+<li>Dimensions: 180 x 175 x 75mm</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[Budget-friendly IP phone with essential features for business communications.]]></excerpt:encoded>
+        <wp:post_id>111</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>voicemax-basic-ip-phone</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="ip-phones"><![CDATA[IP Phones]]></category>
+        <category domain="product_brand" nicename="voicemax"><![CDATA[VoiceMax]]></category>
+        <category domain="product_tag" nicename="poe"><![CDATA[PoE]]></category>
+        <category domain="product_tag" nicename="sme"><![CDATA[SME]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>VM-IP-BASIC</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>69</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sale_price</wp:meta_key>
+            <wp:meta_value>49</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>49</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>345</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>567</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>4.2</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>112</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+    <!-- Product 12: Outdoor Access Point -->
+    <item>
+        <title>EliteNet Outdoor WiFi 6 Access Point</title>
+        <link>http://localhost/product/elitenet-outdoor-wifi-6-access-point/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?post_type=product&amp;p=112</guid>
+        <description></description>
+        <content:encoded><![CDATA[<p>The EliteNet Outdoor WiFi 6 Access Point is built to withstand harsh outdoor environments while delivering enterprise-grade wireless performance. IP67 rated for protection against dust and water.</p>
+
+<h3>Key Features</h3>
+<ul>
+<li>WiFi 6 (802.11ax) outdoor design</li>
+<li>IP67 weatherproof rating</li>
+<li>Operating temperature: -40°C to 65°C</li>
+<li>2x2 MU-MIMO</li>
+<li>Long-range coverage up to 500m</li>
+<li>PoE+ powered (802.3at)</li>
+<li>Built-in surge protection</li>
+<li>Pole/wall mount included</li>
+</ul>
+
+<h3>Specifications</h3>
+<ul>
+<li>Wireless Standard: 802.11ax dual-band</li>
+<li>Data Rate: Up to 1800 Mbps</li>
+<li>Antenna: 5dBi integrated directional</li>
+<li>Power: 802.3at PoE+ (25W typical)</li>
+<li>Enclosure: UV-resistant ABS plastic</li>
+<li>Certifications: IP67, CE, FCC</li>
+</ul>]]></content:encoded>
+        <excerpt:encoded><![CDATA[Rugged outdoor WiFi 6 access point with IP67 rating for all-weather deployment.]]></excerpt:encoded>
+        <wp:post_id>112</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>elitenet-outdoor-wifi-6-access-point</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="access-points"><![CDATA[Access Points]]></category>
+        <category domain="product_brand" nicename="elitenet"><![CDATA[EliteNet]]></category>
+        <category domain="product_tag" nicename="wifi6"><![CDATA[WiFi 6]]></category>
+        <category domain="product_tag" nicename="poe"><![CDATA[PoE]]></category>
+        <wp:postmeta>
+            <wp:meta_key>_sku</wp:meta_key>
+            <wp:meta_value>EN-AP6-OUT</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>399</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price</wp:meta_key>
+            <wp:meta_value>399</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>56</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>total_sales</wp:meta_key>
+            <wp:meta_value>123</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_average_rating</wp:meta_key>
+            <wp:meta_value>4.7</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_wc_review_count</wp:meta_key>
+            <wp:meta_value>28</wp:meta_value>
+        </wp:postmeta>
+    </item>
+
+</channel>
+</rss>

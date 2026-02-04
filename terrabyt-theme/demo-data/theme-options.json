@@ -1,0 +1,74 @@
+{
+  "theme_mods": {
+    "terrabyt_show_top_bar": true,
+    "terrabyt_sticky_header": true,
+    "terrabyt_phone": "+971 4 238 0921",
+    "terrabyt_email": "sales@example.com",
+    "terrabyt_whatsapp_number": "+97142380921",
+    "terrabyt_free_shipping_text": "*Free Shipping on Orders Over AED 500",
+
+    "terrabyt_products_per_page": 12,
+    "terrabyt_products_columns": 4,
+    "terrabyt_default_view": "grid",
+    "terrabyt_shop_sidebar_position": "left",
+    "terrabyt_show_usd_price": true,
+    "terrabyt_usd_rate": 0.27,
+    "terrabyt_show_ex_tax": true,
+
+    "terrabyt_slider_image_1": "",
+    "terrabyt_slider_link_1": "/product-category/routers/",
+    "terrabyt_slider_image_2": "",
+    "terrabyt_slider_link_2": "/product-category/switches/",
+    "terrabyt_slider_image_3": "",
+    "terrabyt_slider_link_3": "/product-category/ip-phones/",
+
+    "terrabyt_promo_banner_1": "",
+    "terrabyt_promo_banner_1_link": "/product-category/networking/",
+    "terrabyt_promo_banner_2": "",
+    "terrabyt_promo_banner_2_link": "/product-category/security/",
+    "terrabyt_promo_banner_3": "",
+    "terrabyt_promo_banner_3_link": "/shop/?on_sale=true",
+
+    "terrabyt_footer_about": "Your trusted IT wholesale and retail distribution partner. We provide cutting-edge technology solutions including networking equipment, IP telephony, security systems, and enterprise solutions at competitive prices.",
+    "terrabyt_copyright_text": "",
+    "terrabyt_popular_searches": "router, 5g router, access point, poe switch, wifi6, wifi7, ip phone, nvr, ip camera",
+
+    "terrabyt_facebook": "https://facebook.com/",
+    "terrabyt_twitter": "https://twitter.com/",
+    "terrabyt_instagram": "https://instagram.com/",
+    "terrabyt_youtube": "https://youtube.com/",
+    "terrabyt_linkedin": "https://linkedin.com/",
+    "terrabyt_tiktok": "",
+    "terrabyt_pinterest": "",
+
+    "terrabyt_app_store_link": "#",
+    "terrabyt_play_store_link": "#",
+    "terrabyt_app_gallery_link": "#",
+
+    "terrabyt_primary_color": "#1a3a6e",
+    "terrabyt_secondary_color": "#f7941d"
+  },
+  "options": {
+    "blogname": "TechStore",
+    "blogdescription": "Your IT Solutions Partner",
+    "show_on_front": "page",
+    "page_on_front": 2,
+    "page_for_posts": 0,
+    "woocommerce_shop_page_id": 3,
+    "woocommerce_cart_page_id": 4,
+    "woocommerce_checkout_page_id": 5,
+    "woocommerce_myaccount_page_id": 6,
+    "woocommerce_currency": "AED",
+    "woocommerce_currency_pos": "left_space",
+    "woocommerce_price_thousand_sep": ",",
+    "woocommerce_price_decimal_sep": ".",
+    "woocommerce_price_num_decimals": 0,
+    "woocommerce_enable_reviews": "yes",
+    "woocommerce_review_rating_required": "yes",
+    "woocommerce_enable_review_rating": "yes",
+    "woocommerce_calc_taxes": "yes",
+    "woocommerce_prices_include_tax": "no",
+    "woocommerce_tax_display_shop": "excl",
+    "woocommerce_tax_display_cart": "excl"
+  }
+}

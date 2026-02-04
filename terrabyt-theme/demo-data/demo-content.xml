@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+    xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+    <title>Terrabyt Demo</title>
+    <link>http://localhost</link>
+    <description>Demo content for Terrabyt Theme</description>
+    <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+    <language>en-US</language>
+    <wp:wxr_version>1.2</wp:wxr_version>
+    <wp:base_site_url>http://localhost</wp:base_site_url>
+    <wp:base_blog_url>http://localhost</wp:base_blog_url>
+
+    <!-- Authors -->
+    <wp:author>
+        <wp:author_id>1</wp:author_id>
+        <wp:author_login>admin</wp:author_login>
+        <wp:author_email>admin@example.com</wp:author_email>
+        <wp:author_display_name>Admin</wp:author_display_name>
+    </wp:author>
+
+    <!-- Product Categories -->
+    <wp:term>
+        <wp:term_id>1</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>networking</wp:term_slug>
+        <wp:term_name><![CDATA[Networking]]></wp:term_name>
+        <wp:term_description><![CDATA[Network equipment including routers, switches, and access points]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>2</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>routers</wp:term_slug>
+        <wp:term_parent>networking</wp:term_parent>
+        <wp:term_name><![CDATA[Routers]]></wp:term_name>
+        <wp:term_description><![CDATA[WiFi routers and wireless networking devices]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>3</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>switches</wp:term_slug>
+        <wp:term_parent>networking</wp:term_parent>
+        <wp:term_name><![CDATA[Switches]]></wp:term_name>
+        <wp:term_description><![CDATA[Network switches and PoE switches]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>4</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>access-points</wp:term_slug>
+        <wp:term_parent>networking</wp:term_parent>
+        <wp:term_name><![CDATA[Access Points]]></wp:term_name>
+        <wp:term_description><![CDATA[Wireless access points for enterprise and home]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>5</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>ip-phones</wp:term_slug>
+        <wp:term_name><![CDATA[IP Phones]]></wp:term_name>
+        <wp:term_description><![CDATA[VoIP phones and IP telephony solutions]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>6</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>pbx-systems</wp:term_slug>
+        <wp:term_name><![CDATA[PBX Systems]]></wp:term_name>
+        <wp:term_description><![CDATA[IP PBX and telephony systems]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>7</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>security</wp:term_slug>
+        <wp:term_name><![CDATA[Security]]></wp:term_name>
+        <wp:term_description><![CDATA[Security cameras and surveillance equipment]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>8</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>ip-cameras</wp:term_slug>
+        <wp:term_parent>security</wp:term_parent>
+        <wp:term_name><![CDATA[IP Cameras]]></wp:term_name>
+        <wp:term_description><![CDATA[Network cameras and surveillance systems]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>9</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>nvr-dvr</wp:term_slug>
+        <wp:term_parent>security</wp:term_parent>
+        <wp:term_name><![CDATA[NVR/DVR]]></wp:term_name>
+        <wp:term_description><![CDATA[Network video recorders and digital video recorders]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>10</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>computers</wp:term_slug>
+        <wp:term_name><![CDATA[Computers]]></wp:term_name>
+        <wp:term_description><![CDATA[Desktop computers and workstations]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>11</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>laptops</wp:term_slug>
+        <wp:term_name><![CDATA[Laptops]]></wp:term_name>
+        <wp:term_description><![CDATA[Laptop computers and notebooks]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>12</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>servers</wp:term_slug>
+        <wp:term_name><![CDATA[Servers]]></wp:term_name>
+        <wp:term_description><![CDATA[Server hardware and rack equipment]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>13</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>storage</wp:term_slug>
+        <wp:term_name><![CDATA[Storage]]></wp:term_name>
+        <wp:term_description><![CDATA[NAS, SAN, and storage solutions]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>14</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>accessories</wp:term_slug>
+        <wp:term_name><![CDATA[Accessories]]></wp:term_name>
+        <wp:term_description><![CDATA[Cables, adapters, and accessories]]></wp:term_description>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>15</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>software</wp:term_slug>
+        <wp:term_name><![CDATA[Software]]></wp:term_name>
+        <wp:term_description><![CDATA[Software licenses and subscriptions]]></wp:term_description>
+    </wp:term>
+
+    <!-- Product Brands -->
+    <wp:term>
+        <wp:term_id>101</wp:term_id>
+        <wp:term_taxonomy>product_brand</wp:term_taxonomy>
+        <wp:term_slug>techwave</wp:term_slug>
+        <wp:term_name><![CDATA[TechWave]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>102</wp:term_id>
+        <wp:term_taxonomy>product_brand</wp:term_taxonomy>
+        <wp:term_slug>netpro</wp:term_slug>
+        <wp:term_name><![CDATA[NetPro]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>103</wp:term_id>
+        <wp:term_taxonomy>product_brand</wp:term_taxonomy>
+        <wp:term_slug>cloudlink</wp:term_slug>
+        <wp:term_name><![CDATA[CloudLink]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>104</wp:term_id>
+        <wp:term_taxonomy>product_brand</wp:term_taxonomy>
+        <wp:term_slug>secureview</wp:term_slug>
+        <wp:term_name><![CDATA[SecureView]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>105</wp:term_id>
+        <wp:term_taxonomy>product_brand</wp:term_taxonomy>
+        <wp:term_slug>datacore</wp:term_slug>
+        <wp:term_name><![CDATA[DataCore]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>106</wp:term_id>
+        <wp:term_taxonomy>product_brand</wp:term_taxonomy>
+        <wp:term_slug>voicemax</wp:term_slug>
+        <wp:term_name><![CDATA[VoiceMax]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>107</wp:term_id>
+        <wp:term_taxonomy>product_brand</wp:term_taxonomy>
+        <wp:term_slug>powertech</wp:term_slug>
+        <wp:term_name><![CDATA[PowerTech]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>108</wp:term_id>
+        <wp:term_taxonomy>product_brand</wp:term_slug>
+        <wp:term_name><![CDATA[EliteNet]]></wp:term_name>
+    </wp:term>
+
+    <!-- Product Tags -->
+    <wp:term>
+        <wp:term_id>201</wp:term_id>
+        <wp:term_taxonomy>product_tag</wp:term_taxonomy>
+        <wp:term_slug>wifi6</wp:term_slug>
+        <wp:term_name><![CDATA[WiFi 6]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>202</wp:term_id>
+        <wp:term_taxonomy>product_tag</wp:term_taxonomy>
+        <wp:term_slug>wifi7</wp:term_slug>
+        <wp:term_name><![CDATA[WiFi 7]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>203</wp:term_id>
+        <wp:term_taxonomy>product_tag</wp:term_taxonomy>
+        <wp:term_slug>5g</wp:term_slug>
+        <wp:term_name><![CDATA[5G]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>204</wp:term_id>
+        <wp:term_taxonomy>product_tag</wp:term_taxonomy>
+        <wp:term_slug>poe</wp:term_slug>
+        <wp:term_name><![CDATA[PoE]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>205</wp:term_id>
+        <wp:term_taxonomy>product_tag</wp:term_taxonomy>
+        <wp:term_slug>gigabit</wp:term_slug>
+        <wp:term_name><![CDATA[Gigabit]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>206</wp:term_id>
+        <wp:term_taxonomy>product_tag</wp:term_taxonomy>
+        <wp:term_slug>enterprise</wp:term_slug>
+        <wp:term_name><![CDATA[Enterprise]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>207</wp:term_id>
+        <wp:term_taxonomy>product_tag</wp:term_taxonomy>
+        <wp:term_slug>sme</wp:term_slug>
+        <wp:term_name><![CDATA[SME]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>208</wp:term_id>
+        <wp:term_taxonomy>product_tag</wp:term_taxonomy>
+        <wp:term_slug>home-office</wp:term_slug>
+        <wp:term_name><![CDATA[Home Office]]></wp:term_name>
+    </wp:term>
+
+    <!-- Pages -->
+    <item>
+        <title>Home</title>
+        <link>http://localhost/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?page_id=2</guid>
+        <description></description>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>2</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>home</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <item>
+        <title>Shop</title>
+        <link>http://localhost/shop/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?page_id=3</guid>
+        <description></description>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>3</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>shop</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <item>
+        <title>Cart</title>
+        <link>http://localhost/cart/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?page_id=4</guid>
+        <description></description>
+        <content:encoded><![CDATA[[woocommerce_cart]]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>4</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>cart</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <item>
+        <title>Checkout</title>
+        <link>http://localhost/checkout/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?page_id=5</guid>
+        <description></description>
+        <content:encoded><![CDATA[[woocommerce_checkout]]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>5</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>checkout</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <item>
+        <title>My Account</title>
+        <link>http://localhost/my-account/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?page_id=6</guid>
+        <description></description>
+        <content:encoded><![CDATA[[woocommerce_my_account]]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>6</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>my-account</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <item>
+        <title>About Us</title>
+        <link>http://localhost/about-us/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?page_id=7</guid>
+        <description></description>
+        <content:encoded><![CDATA[<h2>Welcome to Our Store</h2>
+<p>We are a leading IT wholesale and retail distribution company providing cutting-edge technology solutions to businesses across the region. With years of experience in the industry, we have established ourselves as a trusted partner for enterprise networking, telecommunications, and security solutions.</p>
+
+<h3>Our Mission</h3>
+<p>To provide high-quality IT products and solutions at competitive prices while delivering exceptional customer service and technical support.</p>
+
+<h3>Why Choose Us?</h3>
+<ul>
+<li><strong>Wide Product Range</strong> - From networking equipment to security systems</li>
+<li><strong>Competitive Pricing</strong> - Best prices for wholesale and retail customers</li>
+<li><strong>Expert Support</strong> - Technical assistance from certified professionals</li>
+<li><strong>Fast Delivery</strong> - Quick shipping across the region</li>
+<li><strong>Authorized Distributor</strong> - Official partner for leading brands</li>
+</ul>
+
+<h3>Our Services</h3>
+<p>We offer comprehensive IT solutions including network design, implementation, and support. Our team of experts can help you choose the right products for your business needs.</p>]]></content:encoded>
+        <excerpt:encoded><![CDATA[Leading IT wholesale and retail distribution company providing cutting-edge technology solutions.]]></excerpt:encoded>
+        <wp:post_id>7</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>about-us</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <item>
+        <title>Contact Us</title>
+        <link>http://localhost/contact-us/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?page_id=8</guid>
+        <description></description>
+        <content:encoded><![CDATA[<h2>Get In Touch</h2>
+<p>We'd love to hear from you. Contact us for product inquiries, technical support, or business partnerships.</p>
+
+<h3>Contact Information</h3>
+<p><strong>Address:</strong> Tech Business Center, Innovation District, Dubai, UAE</p>
+<p><strong>Phone:</strong> +971 4 238 0921</p>
+<p><strong>Email:</strong> sales@example.com</p>
+<p><strong>WhatsApp:</strong> +971 4 238 0921</p>
+
+<h3>Business Hours</h3>
+<p>Saturday - Thursday: 9:00 AM - 6:00 PM</p>
+<p>Friday: Closed</p>
+
+<h3>Send Us a Message</h3>
+[contact-form-7 id="contact-form" title="Contact Form"]]]></content:encoded>
+        <excerpt:encoded><![CDATA[Contact us for product inquiries, technical support, or business partnerships.]]></excerpt:encoded>
+        <wp:post_id>8</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>contact-us</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <item>
+        <title>Privacy Policy</title>
+        <link>http://localhost/privacy-policy/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?page_id=9</guid>
+        <description></description>
+        <content:encoded><![CDATA[<h2>Privacy Policy</h2>
+<p>Your privacy is important to us. This privacy policy explains how we collect, use, and protect your personal information.</p>
+
+<h3>Information We Collect</h3>
+<p>We collect information you provide directly to us, such as when you create an account, make a purchase, or contact us for support.</p>
+
+<h3>How We Use Your Information</h3>
+<p>We use the information we collect to process transactions, send communications, and improve our services.</p>
+
+<h3>Information Sharing</h3>
+<p>We do not sell or rent your personal information to third parties. We may share information with service providers who assist us in operating our business.</p>
+
+<h3>Data Security</h3>
+<p>We implement appropriate security measures to protect your personal information from unauthorized access or disclosure.</p>
+
+<h3>Contact Us</h3>
+<p>If you have questions about this privacy policy, please contact us.</p>]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>9</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>privacy-policy</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <item>
+        <title>Terms and Conditions</title>
+        <link>http://localhost/terms-and-conditions/</link>
+        <pubDate>Tue, 04 Feb 2025 00:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <guid isPermaLink="false">http://localhost/?page_id=10</guid>
+        <description></description>
+        <content:encoded><![CDATA[<h2>Terms and Conditions</h2>
+<p>Please read these terms and conditions carefully before using our website or making a purchase.</p>
+
+<h3>General Terms</h3>
+<p>By accessing this website, you agree to be bound by these terms and conditions.</p>
+
+<h3>Products and Pricing</h3>
+<p>All prices are subject to change without notice. We reserve the right to modify or discontinue products at any time.</p>
+
+<h3>Orders and Payment</h3>
+<p>All orders are subject to acceptance and availability. Payment must be received before order processing.</p>
+
+<h3>Shipping and Delivery</h3>
+<p>Delivery times are estimates and may vary. We are not responsible for delays beyond our control.</p>
+
+<h3>Returns and Refunds</h3>
+<p>Please refer to our return policy for information about returns and refunds.</p>
+
+<h3>Warranty</h3>
+<p>Products are covered by manufacturer warranty. Extended warranty options may be available.</p>]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>10</wp:post_id>
+        <wp:post_date>2025-02-04 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2025-02-04 00:00:00</wp:post_date_gmt>
+        <wp:post_modified>2025-02-04 00:00:00</wp:post_modified>
+        <wp:post_modified_gmt>2025-02-04 00:00:00</wp:post_modified_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>terms-and-conditions</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <!-- Navigation Menus -->
+    <wp:term>
+        <wp:term_id>301</wp:term_id>
+        <wp:term_taxonomy>nav_menu</wp:term_taxonomy>
+        <wp:term_slug>primary-menu</wp:term_slug>
+        <wp:term_name><![CDATA[Primary Menu]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>302</wp:term_id>
+        <wp:term_taxonomy>nav_menu</wp:term_taxonomy>
+        <wp:term_slug>footer-menu</wp:term_slug>
+        <wp:term_name><![CDATA[Footer Menu]]></wp:term_name>
+    </wp:term>
+
+</channel>
+</rss>
